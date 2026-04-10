@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人页面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .info {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .info h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .info p {
+            font-size: 18px;
+            margin: 8px 0;
+            color: #555;
+        }
+        
+        .images {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .images h2 {
+            color: #333;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .image-item {
+            text-align: center;
+        }
+        
+        .image-item img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .image-item p {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>个人页面</h1>
+        <p>欢迎访问我的个人主页</p>
+    </div>
+    
+    <div class="info">
+        <h2>个人信息</h2>
+        <p><strong>专业：</strong>计算机科学与技术</p>
+        <p><strong>学号：</strong>2311601</p>
+        <p><strong>姓名：</strong>王天航</p>
+    </div>
+    
+    <div class="images">
+        <h2>图片展示</h2>
+        <div class="image-grid">
+            <div class="image-item">
+                <img src="pics/屏幕截图 2025-11-29 051617.png" alt="截图1">
+                <p>图像 1</p>
+            </div>
+            <div class="image-item">
+                <img src="pics/屏幕截图 2025-11-29 051626.png" alt="截图2">
+                <p>图像 2</p>
+            </div>
+            <div class="image-item">
+                <img src="pics/屏幕截图 2025-11-29 052218.png" alt="截图3">
+                <p>图像 3</p>
+            </div>
+            <div class="image-item">
+                <img src="pics/屏幕截图 2025-11-29 053852.png" alt="截图4">
+                <p>图像 4</p>
+            </div>
+            <div class="image-item">
+                <img src="pics/屏幕截图 2025-11-29 055126.png" alt="截图5">
+                <p>图像 5</p>
+            </div>
+            <div class="image-item">
+                <img src="pics/屏幕截图 2025-11-29 055834.png" alt="截图6">
+                <p>图像 6</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
